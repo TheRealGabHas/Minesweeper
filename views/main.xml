@@ -1,4 +1,4 @@
-<Window Width="1280" Height="720" Resizable="true" CustomHeader="true" Borderless="true" MinWidth="480" MinHeight="360">
+<Window Width="1280" Height="720" Resizable="true" CustomHeader="true" MinWidth="480" MinHeight="360">
 	<VBox Spacing="10">
 		<HeaderBar Title="Minesweeper" Enabled="true"/>
 		<Border Padding="12" Material="Glass" Slot.Padding="16" BorderWidth="5" CornerRadius="09">
