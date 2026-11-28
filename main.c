@@ -13,9 +13,9 @@ static void update_timer_label();
 static int game_click_count = 0;
 static int board_initialized = 0;
 
-static thrd_t timer_thread = 0;
-static int timer_running = 0;
-static int game_timer = 0;
+static thrd_t timer_thread;
+static atomic_int timer_running = 0;
+static atomic_int game_timer = 0;
 
 static Rid window;
 static Rid grid;

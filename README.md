@@ -42,11 +42,11 @@ in active development, API may break if you use the latest release.
 
 ## Build the project
 
-1. Clone the repository `git clone`
+1. Clone the repository `git clone --recursive https://github.com/TheRealGabHas/Minesweeper`
 2. Configure the build directory : `cmake -S . -B build`
 3. Compile : `cmake --build build`
 
-At this point, this should be cross-platform but has only been tested on Linux.
+At this point, this should be cross-platform but has only been tested on Linux and Windows (using MSVC).
 
 ## Conclusion
 

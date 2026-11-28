@@ -8,6 +8,13 @@
 
 #include "minesweeper.h"
 
+#ifdef _WIN32
+static int rand_r(unsigned int *seed) {
+    *seed = *seed * 1103515245u + 12345u;
+    return (int)((*seed >> 16) & 0x7FFF);
+}
+#endif
+
 static unsigned int ms_random_seed;
 
 static int random_int(const int min, const int max) {

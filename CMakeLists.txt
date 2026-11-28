@@ -4,11 +4,13 @@ project(Minesweeper C)
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 
+# Fix to build on windows using MSVC
+if (MSVC)
+    add_compile_options(/experimental:c11atomics)
+endif()
+
 # Find the locally bundled Raven library
-find_package(raven CONFIG REQUIRED
-        PATHS "${CMAKE_CURRENT_SOURCE_DIR}/lib/raven"
-        NO_DEFAULT_PATH
-)
+add_subdirectory(lib/raven)
 
 file(COPY views DESTINATION ${CMAKE_BINARY_DIR})
 
@@ -36,3 +38,4 @@ add_custom_command(
 
 add_custom_target(CopyViews ALL DEPENDS "${BUILD_VIEW}")
 add_dependencies(Minesweeper CopyViews)
+
